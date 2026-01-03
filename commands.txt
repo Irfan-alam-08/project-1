@@ -1,0 +1,8 @@
+# have to run in terminal just one time for each projects to initialize git
+git init
+# have to run in terminal everytime to add new files/code/lines 
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Irfan-alam-08/project-1.git
+git push -u origin main
