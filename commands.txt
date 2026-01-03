@@ -1,9 +1,0 @@
-# have to run in terminal just one time for each projects to initialize git
-git init
-# have to run in terminal everytime to add new files/code/lines 
-git add .
-# have to run in terminal for get a commit, it shows what changes or updates i made in my files/codes
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/Irfan-alam-08/project-1.git
-git push -u origin main
